@@ -1,0 +1,8 @@
+E:\Project\WebApplication1\WebApplication1\bin\WebApplication1.dll
+E:\Project\WebApplication1\WebApplication1\bin\WebApplication1.pdb
+E:\Project\WebApplication1\WebApplication1\bin\WebApplication1.xml
+E:\Project\WebApplication1\WebApplication1\obj\Debug\WebApplication1.Resources.resources
+E:\Project\WebApplication1\WebApplication1\obj\Debug\WebApplication1.vbproj.GenerateResource.Cache
+E:\Project\WebApplication1\WebApplication1\obj\Debug\WebApplication1.dll
+E:\Project\WebApplication1\WebApplication1\obj\Debug\WebApplication1.xml
+E:\Project\WebApplication1\WebApplication1\obj\Debug\WebApplication1.pdb
